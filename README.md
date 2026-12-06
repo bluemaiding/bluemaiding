@@ -1,10 +1,13 @@
 # Hi there 👋
 
-I'm **bluemaiding**.
+I'm **bluemaiding**, an Electronic Information Science and Technology student at **Nanjing University**.
 
-- 🌱 Currently learning and building
-- 💻 Interested in software development
-- 🚀 Welcome to explore my GitHub
+- 🌱 Exploring embedded systems, computer vision, and AI agents
+- 🛠️ Building with C/C++, Python, STM32, and ESP32
+- 💡 Interested in connecting software with hardware to bring ideas to life
+- 🎸 Outside of coding, I enjoy playing guitar
+- 🚀 Learning by building — welcome to explore my projects!
+
 
 ---
 
