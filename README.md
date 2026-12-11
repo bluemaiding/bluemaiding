@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm **bluemaiding**, an Electronic Information Science and Technology student at **Nanjing University**.
+I'm **maiding_blue**, an Electronic Information Science and Technology student at **Nanjing University**.
 
 - 🌱 Exploring embedded systems, computer vision, and AI agents
 - 🛠️ Building with C/C++, Python, STM32, and ESP32
